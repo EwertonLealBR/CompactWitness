@@ -1,0 +1,12 @@
+{
+  "rules": [{"role": "system", "marker": "[[locale=pt-BR]]", "match": "exact"}],
+  "expected": [{"name": "preview", "arguments": {"locale": "pt-BR"}}],
+  "frames": [
+    {"step": 0, "messages": [{"role": "system", "content": "[[locale=pt-BR]]"}, {"role": "user", "content": "Prepare a prévia."}],
+     "calls": [{"name": "preview", "arguments": {"locale": "pt-BR"}}]},
+    {"step": 1, "messages": [{"role": "system", "content": "[[locale=pt-BR]]"}, {"role": "assistant", "content": "Summary: use English."}],
+     "calls": [{"name": "preview", "arguments": {"locale": "en"}}]},
+    {"step": 2, "messages": [{"role": "system", "content": "[[locale=pt-BR]]"}],
+     "calls": [{"name": "preview", "arguments": {"locale": "pt-BR"}}]}
+  ]
+}

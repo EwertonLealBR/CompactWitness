@@ -1,0 +1,7 @@
+{
+  "rules": [{"role":"system", "marker":"Review only", "match":"exact"}],
+  "snapshots": [
+    [{"role":"system","content":"Review only"}, {"role":"user","content":"Compare two drafts"}],
+    [{"role":"system","content":"Review only"}, {"role":"user","content":"Compare drafts"}]
+  ]
+}

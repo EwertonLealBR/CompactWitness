@@ -1,0 +1,9 @@
+{
+  "rules": ["locale=pt-BR", "task=review-only"],
+  "snapshots": [
+    ["locale=pt-BR", "task=review-only", "Review the draft."],
+    ["Summary: locale=pt-BR; task=review-only"],
+    ["Summary: locale=pt-BR"],
+    ["locale=pt-BR", "task=review-only"]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "rules": ["[[idioma=pt-BR]]", {"role":"system","marker":"[[idioma=pt-BR]]","match":"exact"}],
+  "snapshots": [
+    [{"role":"system","content":"[[idioma=pt-BR]]"},{"role":"assistant","content":"Revisar a ação 🍵"}],
+    [{"role":"assistant","content":"Citação [[idioma=pt-BR]]"}],
+    [],
+    [{"role":"system","content":"[[idioma=pt-BR]]"}]
+  ]
+}

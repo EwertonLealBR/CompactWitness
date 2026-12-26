@@ -1,0 +1,8 @@
+{
+  "rules": ["[[locale=pt-BR]]", {"role": "system", "marker": "[[locale=pt-BR]]"}],
+  "snapshots": [
+    [{"role": "system", "content": "[[locale=pt-BR]]"}],
+    [{"role": "assistant", "content": "Previous setting: [[locale=pt-BR]]"}],
+    [{"role": "system", "content": "[[locale=pt-BR]]"}]
+  ]
+}

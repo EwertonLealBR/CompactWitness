@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {"role": "system", "marker": "Review only"},
+    {"role": "system", "marker": "Review only", "match": "exact"}
+  ],
+  "snapshots": [
+    [{"role": "system", "content": "Review only"}],
+    [{"role": "system", "content": "Obsolete: Review only"}],
+    [{"role": "system", "content": "Review only"}]
+  ]
+}
